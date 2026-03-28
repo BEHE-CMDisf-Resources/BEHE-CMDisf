@@ -1,0 +1,18 @@
+Debu: হ্যালো? হ্যালো? শোনা যাচ্ছে তো?
+Riya: হ্যাঁ হ্যাঁ, পাচ্ছি তোকে। বল, কী হলো?
+Debu: আর বলিস না, D B M S-এর exam নিয়ে একদম মাথা গরম হয়ে যাচ্ছে! মানে,  syllabus এত বড়, আমি ঠিক বুঝতেই পারছি না, কোথা থেকে start করব!
+Riya: Oh, same, same! মানে, আমি তো কিছু পড়েছি, but, উহ, normalization টা বুঝতে গিয়ে পুরো confuse হয়ে গেছি।
+Debu: ঠিক বলেছিস! মানে, B C N F, Three N F, Four N F, মানে, সব একসাথে ঘুলিয়ে যাচ্ছে! তুই কোনো no- notes বানিয়েছিস নাকি?
+Riya: হ্যাঁ, মানে, একটু বানিয়েছি, but still, fully ready না। O হ্যাঁ, তোর কাছে indexing আর transaction- এর notes আছে?
+Debu: Oh, indexing টা তো ভালোই বুঝেছি, but, transaction isolation levels? ওগুলো একটু, umm- অনেক টাই tough লাগছে।
+Riya: Ohh, same! Serializability, deadlock prevention উফ- মাথার ওপর দিয়ে যাচ্ছে!
+Debu: হ্যাঁ, exactly! একটা কাজ করি? মানে, আজ রাতেই আমরা একটা quick revision call করি?
+Riya: হ্যাঁ হ্যাঁ, ভালো idea, তোর class notes সব আছে তো?
+Debu: উহ- actually, না রে, কিছু missing আছে। অর্জুন-এর notes ভালো, but, ও তো সবসময় busy!
+Riya: Ha ha ha, classic অর্জুন! ঠিক আছে, আমি ওকে একবার message পাঠিয়ে দেখি!
+Debu: হ্যাঁ, পাঠিয়ে দে! আর, তুই  E R diagrams ঠিকঠাক বুঝেছিস তো?
+Riya: Hmm, মোটামুটি বুঝেছি, but weak entity, sorry, weak relationship- টাই doubt আছে।
+Debu: আরে, ওটা আমিও ভালো করে পড়িনি! আচ্ছা, এক কাজ করি, আজ রাত ৯টায় call করি, then we help each other out।
+Riya: হ্যাঁ হ্যাঁ, perfect!
+Debu: হ্যাঁ, ঠিক আছে, call করে নিস, call করে নিস! Bye!
+Riya: Bye bye!

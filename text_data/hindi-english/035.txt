@@ -1,0 +1,45 @@
+Divya: अच्छा बच्चों, आज हम photosynthesis पढ़ेंगे। मतलब, पौधे कैसे food बनाते हैं sunlight से।
+Rohit: Ma’am, एक सवाल है… umm, पौधे रात में भी खाना बनाते हैं क्या?
+Divya: अच्छा question, लेकिन नहीं। Photosynthesis सिर्फ दिन में होती है, जब light हो।
+Rani: तो ma’am, अगर cloud हो जाए तो क्या पौधे भूखे रह जाते हैं?
+Divya: अरे नहीं, ऐसा नहीं। Clouds में भी कुछ light आती है। बस process थोड़ी slow हो जाती है।
+Aman: Ma’am, plant का breakfast, lunch और dinner अलग-अलग time पे होता है क्या?
+Divya: अरे Aman, पौधों का कोई lunch dinner schedule नहीं होता। जब light होती है, वो food बना लेते हैं।
+Rohit: मैं-मैं पूछ रहा था… ma’am, अगर bulb की light डाल दें पौधे पर, तो भी photosynthesis होगा?
+Divya: हाँ Rohit, artificial light से भी हो सकता है, लेकिन bulb से उतना effective नहीं। Special grow lights होती हैं।
+Rani: Ma’am, ये जो food बनता है, वो pizza जैसा होता है क्या?
+Divya: pizza नहीं, Rani, ये glucose होता है, एक तरह की sugar।
+Aman: sugar? मतलब plant के अंदर मिठाई भर जाती है?
+Divya: मिठाई नहीं, energy storage होता है। Plant starch form में रख लेता है।
+Rohit: uh, तो ma’am… photosynthesis का formula याद कैसे रखें?
+Divya: Simple है, carbon dioxide plus water, in presence of sunlight and chlorophyll, gives glucose plus oxygen।
+Rani: chlorophyll… वो green वाला रंग है न?
+Divya: Exactly, वही pigment है जो light absorb करता है।
+Aman: अगर किसी plant की पत्तियाँ red हों, तो क्या वो photosynthesis नहीं करेगा?
+Divya: करेगा, लेकिन उसमें भी pigments होते हैं जो light absorb कर सकते हैं। बस green कम दिखता है।
+Rohit: ma’am, एक doubt… oxygen जो निकलती है, वो हवा में balloons भरने के काम आती है क्या?
+Divya: the-theoretically हाँ, oxygen से balloons भर सकते हो। But plants का काम environment balance करना है।
+Rani: अगर हम plant को dark room में रख दें… तो?
+Divya: तब photosynthesis नहीं होगी। सिर्फ respiration होगा, यानी plant oxygen consume करेगा।
+Aman: ओह, मतलब plant भी सांस लेता है?
+Divya: बिल्कुल। दिन में वो oxygen release करता है, और रात में consume भी करता है।
+Rohit: मतलब… plant room में रखोगे तो oxygen देगा और लेगा भी? con-confusing है।
+Divya: हाँ, लेकिन दिन में ज्यादा oxygen release करता है। इसलिए घर में plants रखना अच्छा होता है।
+Rani: ma’am, ये जो glucose बनता है, क्या हम सीधे खा सकते हैं?
+Divya: नहीं, वो plant की cells के अंदर होता है। हमें indirectly fruits और vegetables में मिलता है।
+Aman: तो मतलब ma’am, हर fruit photosynthesis का product है?
+Divya: बिल्कुल सही, बहुत बढ़िया! Fruits, vegetables, grains, all are outcome of photosynthesis।
+Rohit: ma’am, अगर sun ही न निकले… for example one week तक?
+Divya: तब plants grow नहीं कर पाएंगे। Long term में वो survive भी नहीं कर पाएंगे।
+Rani: मतलब sun ही उनकी canteen है?
+Divya: हाँ, बिल्कुल। Sunlight ही उनकी main canteen है।
+Aman: तो conclusion ये है कि sun नहीं होगा, तो हम भी नहीं होंगे।
+Divya: सही कहा। इसलिए कहते हैं, sun is the ultimate source of energy।
+Rohit: Okay ma’am, अब थोड़ा clear है। मुझे बस formula याद रखना है।
+Rani: मुझे तो बस ये याद रहेगा कि plants भी sugar बनाते हैं।
+Aman: और मुझे ये कि lunch dinner का कोई time table नहीं होता उनका।
+Divya: ठीक है बच्चों, आज के लिए इतना ही। अगली class में experiments करेंगे।
+Rohit: Great ma’am, see you!
+Rani: bye ma’am!
+Aman: thank you, ma’am!
+Divya: bye students, good night

@@ -1,0 +1,73 @@
+Professor: এই… সবাই quiet হবে? আজ আমরা একটু theoretical topic নেব—sets আর তাদের operations।
+
+Riya: Sir, umm… মানে set মানে basically একটা collection, right?
+
+Professor: Exactly, very good। Set মানে well-defined collection of objects। For example, A set of vowels: A = {a, e, i, o, u}।
+
+Arjun: Wait wait… মানে সব vowel একসাথে রাখলে সেটা set হয়ে গেল?
+
+Professor: হ্যাঁ, কারণ well-defined।
+
+Aditi: Sir, আমি তো confused হই—list আর set-এর মধ্যে difference কী?
+
+Professor: ভালো question। List-এ order matter করে, আর elements repeat হতে পারে। কিন্তু set-এ order matter করে না, আর repetition হয় না।
+
+Kabir: Ohh… মানে যদি আমি লিখি {1,2,3} আর {3,2,1}, সেটা same set?
+
+Professor: Correct!
+
+Riya: Sir, উহ্… null set মানে কি empty set-ই?
+
+Professor: একদম। Null set মানে কোনো element নেই। Symbolically লেখা হয় curly bracket with nothing inside।
+
+Arjun: হাহাহা, মানে আমার bank account-এর balance-ও null set।
+
+Professor: হাহা, funny but technically not wrong।
+
+Aditi: Sir, subset concept-টা একটু clear করবেন? আমি সবসময় গুলিয়ে ফেলি।
+
+Professor: Subset মানে—যদি set A-এর সব elements set B-এর মধ্যে থাকে, তাহলে A হলো subset of B।
+
+Kabir: Umm… মানে যদি A = {1,2} আর B = {1,2,3,4}, তাহলে A subset of B?
+
+Professor: Exactly।
+
+Riya: Sir, proper subset মানে কী?
+
+Professor: Proper subset মানে A ⊂ B কিন্তু A ≠ B।
+
+Arjun: মানে যদি দুইটা exactly same হয়, সেটা proper subset না, শুধু subset?
+
+Professor: একদম তাই।
+
+Aditi: Sir, union আর intersection—এগুলোতে আমি একটু stuck হয়ে যাই।
+
+Professor: Okay, union মানে combine সব elements—without repetition। Intersection মানে only common elements।
+
+Kabir: Example দিলে clear হবে।
+
+Professor: ধরো A = {1,2,3} আর B = {3,4,5}। Union হবে {1,2,3,4,5}। Intersection হবে শুধু {3}।
+
+Riya: Ohh, এখন বুঝলাম।
+
+Arjun: Sir, compliment মানে?
+
+Professor: Compliment of a set মানে যে elements universal set-এ আছে, কিন্তু ওই set-এ নেই।
+
+Aditi: Universal set মানে সব possible element?
+
+Professor: হ্যাঁ, context-এর উপর depend করে। যেমন যদি আমরা discussion করি natural numbers নিয়ে, তাহলে universal set হলো সব natural numbers।
+
+Kabir: Hmm… interesting। মানে সব operation context-based।
+
+Professor: Exactly। তাই set theory হলো mathematical language-এর foundation।
+
+Riya: Sir, আজকে clear লাগল।
+
+Arjun: হ্যাঁ, এখন আর subset-union গুলাবে না।
+
+Aditi: Same here, thank you sir।
+
+Professor: Good, সবাই revise করে নিস। Next class-এ Venn diagram করব। Okay, bye for today।
+
+Kabir: Bye sir!

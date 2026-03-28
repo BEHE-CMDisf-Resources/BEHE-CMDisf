@@ -1,0 +1,67 @@
+Professor: আচ্ছা, আজ আমরা একটা নতুন topic নেব—Acids, Bases আর তাদের properties।
+
+Riya: Umm… madam, acid মানে কি শুধু lemon juice-এর মতো sour taste-ওয়ালা জিনিস?
+
+Professor: হ্যাঁ, lemon juice-এ citric acid থাকে। কিন্তু সব acid খাওয়া যায় না, অনেকগুলো dangerous। যেমন hydrochloric acid।
+
+Kabir: Wait wait… মানে H C L, right?
+
+Professor: Correct, H C L হলো hydrochloric acid। এটা strong acid।
+
+Arnav: Sir—uhh sorry, madam, আমি তো সবসময় confuse হই… base আর alkali same নাকি আলাদা?
+
+Professor: ভালো প্রশ্ন। Base মানে যেকোনো substance যেটা proton accept করে। Alkali মানে water-soluble base।
+
+Aditi: Ohh! মানে sodium hydroxide—N a O H—ওটা alkali?
+
+Professor: একদম ঠিক। N a O H dissolve হলে hydroxide ion দেয়, তাই সেটা alkali।
+
+Riya: Madam, আমি তো একটা chart-এ দেখেছিলাম… p H scale?
+
+Professor: Yes, p H scale acid-base strength measure করে। Zero থেকে seven হলো acidic, seven হলো neutral, আর seven থেকে fourteen হলো basic।
+
+Kabir: উহ্, তাহলে lemon juice p H কত?
+
+Professor: Lemon juice-এর p H usually দুই-এর মতো।
+
+Arnav: দুই? মানে খুব strong acid নাকি?
+
+Professor: Strong না, moderately strong। Stomach acid—মানে gastric juice—ওর মধ্যে hydrochloric acid থাকে, সেটা প্রায় one point five p H।
+
+Aditi: উফ, তাই বলো! তাই তো spicy food খেলেই sometimes সমস্যা হয়।
+
+Riya: Madam, bases কি সব time bitter taste-এর হয়?
+
+Professor: হ্যাঁ, generally bitter taste, আর touch করলে slippery feel হয়। কিন্তু মনে রেখো, taste করার জন্য direct experiment করা dangerous।
+
+Kabir: হাহা, obvious! আমি তো একবার lab-এ ভুল করে N a O H-এর solution হাত দিয়ে ছুঁয়েছিলাম… slippery লেগেছিল।
+
+Arnav: আমি তো জানতাম না… তাহলে সেটা base-এর typical property।
+
+Aditi: Madam, neutralization reaction-টা আবার explain করবেন?
+
+Professor: অবশ্যই। Neutralization মানে acid plus base gives salt and water। Example: H C L plus N a O H gives N a C l plus water।
+
+Riya: Ohh, simple! মানে vinegar আর baking soda mix করলে fizz হয়—সেটাও neutralization?
+
+Professor: Exactly! Vinegar-এ acetic acid আছে, baking soda হলো sodium bicarbonate—reaction-এ carbon dioxide release হয়।
+
+Kabir: Madam, আমি একটু doubt করছি… soap কি base?
+
+Professor: Yes, soap alkaline nature-এর। তাই skin dry করে।
+
+Arnav: আচ্ছা, বুঝলাম। মানে acid সবসময় dangerous না, আর base-ও সবসময় safe না।
+
+Aditi: True… মানে ammonia-এর smell-টা তো একদম unbearable।
+
+Professor: হ্যাঁ, ammonia হলো weak base, কিন্তু smell খুব strong।
+
+Riya: Okay madam, আজকে অনেক clear হলো।
+
+Kabir: Same, এখন confusion নেই।
+
+Arnav: হ্যাঁ, আমি তো এখন acid-base নিয়ে মজা করে পড়তে পারব।
+
+Aditi: Thank you madam!
+
+Professor: Very good, সবাই revise করে নিস। Okay, class over, see you tomorrow।

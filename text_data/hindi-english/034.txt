@@ -1,0 +1,49 @@
+Divya: sir, ये black hole concept थोड़ा con-confusing लग रहा है… मैं-मैं समझ नहीं पा रही।
+Aman: हाँ, मुझे भी… मतलब, light भी escape नहीं कर सकती… right?
+Rohit: सही कहा, और actually मैं सोच रहा था कि black hole सिर्फ empty space में hole है… uhh, मतलब नहीं, वो dense matter का region है।
+Rani: wait wait, event horizon क्या होता है exactly?
+Rohit: हाँ, वो वो surface है जहाँ से light भी बाहर नहीं जा सकती… umm, basically वो boundary है।
+Divya: sir, singularity… वो point है ना, जहाँ density infinite होती है?
+Rohit: hmm, सही… मतलब equations fail हो जाती हैं वहाँ।
+Aman: o m g, तो वहाँ physics का normal rule काम नहीं करता?
+Rani: ठीक है… मतलब general relativity dominate करती है वहाँ।
+Divya: और sir, black holes सिर्फ stars collapse होने से बनते हैं क्या?
+Rohit: हाँ, mostly… जब massive star अपनी fuel खत्म कर देता है और super nova होता है।
+Aman: मतलब core collapse हो जाता है और फिर… umm, black hole बन जाता है।
+Rani: ohh, और size भी अलग-अलग होता है, right?
+Rohit: हाँ, stellar, intermediate और super massive black holes होते हैं।
+Divya: super massive मतलब millions और billions sun mass के?
+Aman: exactly! Center of galaxies में पाए जाते हैं।
+Rani: sir, gravitational pull इतना strong होने पर time भी affect होता है?
+Rohit: हाँ, time dilation… matlab जो पास है black hole के, उसका time slow लगता है।
+Divya: matlab मैं अगर पास जाऊँ तो बाहर लोग faster age होंगे?
+Rohit: हाँ, सही समझी! ये theory of relativity का part है।
+Aman: और Hawking radiation क्या होती है? मैंने कहीं पढ़ा था…
+Rohit: uhh, वो quantum effect है… black holes धीरे-धीरे energy emit करते हैं और shrink होते हैं।
+Rani: मतलब वो धीरे destroy भी हो सकते हैं?
+Rohit: हाँ, theoretically, बहुत long time में।
+Divya: sir, क्या कोई real image black hole का भी दिखा है?
+Rohit: हाँ, Event Horizon Telescope ने first image capture किया था… shadow जैसा दिखता है।
+Aman: wow, मतलब indirectly देखा जा सकता है।
+Rani: और sir, हम वहाँ travel भी कर सकते हैं कभी?
+Rohit: haha, अभी नहीं… extreme gravity है, कोई survive नहीं कर सकता।
+Divya: मतलब practically सिर्फ study कर सकते हैं।
+Aman: hmm, मतलब fas-fascinating और dangerous दोनों हैं।
+Rani: और black hole के पास stars या light कैसे affect होते हैं?
+Rohit: ठीक है… light bend होती है gravitational lensing से, और stars orbit disturb होते हैं।
+Divya: उफ, इतना heavy concept…
+Aman: wait wait, मैं-मैं सोच रहा हूँ, अगर two black holes merge करें तो क्या होगा?
+Rohit: हाँ, वो gravitational waves create करते हैं। Detect किया जा सकता है detectors से।
+Rani: sir, collisions का data भी real मिला है क्या?
+Rohit: हाँ, L I G O और Virgo observatories से signals detect हुए हैं।
+Divya: wow, मतलब ये theory ही नहीं, observation भी हुई।
+Aman: और sir, accretion disk क्या है?
+Rohit: hmm, वो matter की rotating layer होती है जो black hole के चारों ओर attract होती है… high energy radiation emit करती है।
+Rani: मतलब X rays detect होती हैं वहाँ से।
+Divya: sir, समझ गया… अब थोड़ी clarity है।
+Aman: yeah… ये mind blowing है।
+Rohit: okay, कल हम black hole के effects on nearby stars और light detail में discuss करेंगे।
+Rani: perfect!
+Divya: thank you sir!
+Aman: bye Rohit!
+Rohit: bye guys, फिर मिलते हैं।

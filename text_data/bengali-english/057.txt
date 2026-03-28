@@ -1,0 +1,29 @@
+Professor: Alright, uhh...good morning, everyone! So, আজকে, umm... আমরা indexing নিয়ে কথা বলবো।   Indexing, basically, data retrieval কে fast করার একটা technique. তোমরা সবাই, উহ, বই-তে index দেখেছো, right? যেখানে কোনো একটা term খুঁজলে,... last page-এ  থাকে, ...আর সেখান থেকে page number পেয়ে যাও, মানে,.... পুরো বই পড়তে হচ্ছেনা,... পড়তে হচ্ছেনা।
+
+Student1: Sir, sir! উহ...আপনি বলছেন indexing হলো, মানে একটা...একটা list, sorry, table of contents মতো?
+
+Professor: Uhh—না, not exactly. দেখো, table of contents শুধু   major sections বলে, but একটা index, মানে, বই-র last-এ  থাকা index টা specific words—keywords এর location point করে।   Data base-এ indexing, data fast retrieve করতে help করে, without scanning entire table.....So, umm —right, একটা example ধরি।   ধরো একটা table আছে, umm, say Student Table, আর আমরা mostly roll number দিয়ে search করি।   এখন, যদি কোনো index না থাকে, database-টা  uhhh, মানে, সব row manually check করতে হবে—
+
+Aditi: Uhh, full table scan মতো?
+
+Professor: Yes, exactly! Full table scan! Which is obviously slow for large tables. Indexing, umm, একটা আলাদা  structure create করে,  kinda like a sorted list, যেটা দিয়ে  data খুব fast search করা যাবে।
+
+Student1: Sir, uhhh, কি ধরনের  structure? Uhh, linked list নাকি, অন্য কিছু?
+
+Professor: Oh, good question! Uh, most database B -Tree বা, umm, B plus Tree use করে। ....Uhh, কেউ কি এখানে  data structure-এ  tree নিয়ে কাজ করেছো?
+
+Professor: Uhh, okay, যারা করোনি তাদের জন্য, B Tree হলো একটা self-balancing tree. এতে data sorted থাকে, আর search, insert, delete করে, umm, Order of log n time-এ।
+
+Arjun: Uh, sir, but B S T  দিয়ে করলে, faster হবে না?
+
+Professor: Ahh! বেশ ভালো প্রশ্ন।  দেখ, B S T যদি unbalanced হয়, তাহলে ওটা... ওটা  একটা linked lee ...list এর মতো হয়ে যাবে! তবে, B -Trees, উম, একটা balanced structure maintain করে,... তাই search time Order of log n-এ থাকে।
+
+Aditi: Uh, sir, মানে, index কি extra space নেয়?
+
+Professor: Ah! এটা খুব important point! Index, extra space নেয়, কারণ, ummm, ওটা আলাদা store হয়।    তাই আমরা সব column-এ index দিই না—শুধু ওইগুলো যেগুলো frequently search করি।
+
+Student1: Ohhh, তাই মানে সব column-এ  indexing করলে, uhhh, খারাপ হয়ে যেতে পারে?
+
+Professor: Exactly! Uhhh, too many indexes মানে, insert আর update slow হয়ে যাবে, কারণ, প্রত্যেকবার data update হলে index ও  update হতে হবে।
+
+Professor: Alright, great! তোমরা indexing chapter টা একবার ভালো করে পড়ো, ভালো করে পড়ো, আর, umm, next class-এ   আমরা uhhhh—, wait,... wait, let me check— ohhh, হ্যাঁ!  Query optimization নিয়ে কথা বলবো! Okay, see you all next time!

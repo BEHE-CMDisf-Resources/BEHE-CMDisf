@@ -1,0 +1,40 @@
+Rohit: Guys, seriously, Wi-Fi आजकल इतना slow क्यों है? Assignment deadline भी तो करीब है।
+Divya: हाँ, मैं-मैं try कर रही हूँ कुछ download करने की, but हर बार stuck हो जाता है।
+Aman: wait wait, मैं सोच रहा हूँ, router restart करते हैं? Maybe थोड़ी speed recover हो जाए।
+Rani: uhh, मैंने अभी देखा, signal तो weak नहीं है, लेकिन lag बहुत है।
+Rohit: hmm, मेरा तो laptop भी बार-बार disconnect कर रहा है।
+Divya: O M G, और backup files भी online हैं, panic हो रहा है।
+Aman: ठीक है, मैं-मैं सोच रहा हूँ mobile hot spot try करूँ? Data तो थोड़ा कम है।
+Rani: hmm, वो भी slow होगा probably, और battery भी drain होगी।
+Rohit: wait wait, office Wi-Fi वाले log-in cre-credentials भूल गए, maybe campus fire wall block कर रहा है।
+Divya: अरे uhh, last week भी ऐसा हुआ था, मुझे याद आया, तब V P N help किया था।
+Aman: सही, V P N try करते हैं, लेकिन server भी तो busy होगा।
+Rani: O M G, assignment तो बाकी बचा है, hmm, मैं think कर रही हूँ, अगर files download ही ना हो पाए तो?
+Rohit: उफ, panic मत करो, हम step by step कर सकते हैं।
+Divya: ठीक है, लेकिन time भी कम है। मैं-मैं start करती हूँ document first save करना।
+Aman: मैं check करता हूँ router, restart करना पड़े तो करता हूँ।
+Rani: मैं meanwhile local copy बनाऊँगी, just in case।
+Rohit: good idea, Divya, आप पहले file save करो, मैं hot spot setup करता हूँ।
+Divya: hmm, okay, done! अब download slowly हो रहा है।
+Aman: perfect, signal improve हो गया lagging कम।
+Rani: उफ, finally थोड़ा relief मिला, लेकिन अभी भी deadline tension है।
+Rohit: हाँ, लेकिन team work से manage हो जाएगा।
+Divya: exactly, हम panic मत करें, focus कर के complete करेंगे।
+Aman: wait wait, मैंने notice किया, back ground apps बहुत load ले रहे हैं, close कर दो।
+Rani: hmm, yes, multi tasking slow कर रहा है Wi-Fi।
+Rohit: और मैं-मैं सोच रहा हूँ, browser tabs भी कम खोलूँ।
+Divya: okay, अब speed थोड़ी और fast हो गई।
+Aman: ठीक है, remaining assignment save करो और upload start करो।
+Rani: uhh, मैं monitor करती हूँ upload status।
+Rohit: अच्छा, अब time भी manage हो रहा है।
+Divya: O M G, relief! आखिरकार almost done।
+Aman: हाँ, बस final check बचा है।
+Rani: okay, और backup भी store कर लिया।
+Rohit: great, अब relax कर सकते हैं।
+Divya: yes, next time better plan करना चाहिए Wi-Fi issue के लिए।
+Aman: agreed, pre download ne-necessary files।
+Rani: haha, lesson learned!
+Rohit: चलो, assignment safe, अब chill करते हैं।
+Divya: bye guys!
+Aman: bye!
+Rani: bye

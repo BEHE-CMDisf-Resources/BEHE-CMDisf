@@ -1,0 +1,33 @@
+Arjun: "Hey Kabir, কি রে? কোথায় যাচ্ছিস এত তাড়াতাড়ি?"
+
+Kabir: "Oh, অর্জুন! Actually, আমি...আমি একটু garage-এ যাচ্ছিলাম. Car টা....car-টা start হচ্ছিলো না."
+
+Arjun: "Oh, সত্যি? কি হলো আবার? কত বছর হলো গাড়িটা কিনেছিস?"
+
+Kabir: "এ... একদম নতুন নয়, তবে বেশি পুরনোও নয়. About five years, maybe? But lately, its been giving me, like, some trouble. Sometimes, start হয় না, আবার... আবার sometimes, engine টা যেন... যেন কেমন vibrate করে."
+
+Arjun: "Hmm, that doesn't sound good. তুই কোন company-র গাড়ি চালাস?"
+
+Kabir: "আমি? আমি চালাই... চালাই  Maruti. Swift. You know, the red one. ভালো ছিল প্রথম দিকে, but এখন..."
+
+Arjun: "হ্যাঁ, Swift তো generally ভালো গাড়ি বলে শুনেছি. Maybe its just a small issue? Battery-তে problem হতে পারে, or... or maybe the starter motor?"
+
+Kabir: "হ্যাঁ, সেই রকম কিছু মনে হচ্ছে. Actually, একবার battery change করেছিলাম, about a year ago. But the problem...the problem came back. So, I am thinking... thinking maybe its something else. Like, you said, the starter motor or... or maybe even the alternator?"
+
+Arjun: "Could be. দেখ, আমি তো আর mechanic নই, but...but আমারও আগে একবার alternator-এ problem হয়েছিল. গাড়ি চলতে চলতে বন্ধ হয়ে গিয়েছিল, মাঝ পথে."
+
+Kabir: "বাবা! সেটা তো খুব ভয়ের ব্যাপার! আমারও সেটাই ভয় লাগছে. যদি রাস্তায়... যদি রাস্তায় বন্ধ হয়ে যায় তো?"
+
+Arjun: "না, না, অতটা খারাপ নাও হতে পারে. Maybe its just a, you know, a loose connection or something? But garage-এ দেখানোই ভালো. তারা better বলতে পারবে."
+
+Kabir: "হ্যাঁ, তাই মনে হচ্ছে. Actually, আমি ভাবছিলাম... ভাবছিলাম একটা নতুন গাড়ি কিনবো নাকি. But... but এখন তো অতটা budget নেই."
+
+Arjun: "I understand. নতুন গাড়ি তো একটা বিশাল ব্যাপার. কত খরচ. তবে, market-এ অনেক ভালো second-hand গাড়িও পাওয়া যায়, জানিস তো? If you... if you look around properly..."
+
+Kabir: "Hmm, সেটাও একটা option. But আমার না... আমার নতুন গাড়ির শখ আছে ছোট বেলা থেকে. Especially that, umm, the Tata Nex-on? ওইটা আমার খুব পছন্দ."
+
+Arjun: "Oh, Nex-on তো দারুণ গাড়ি. আমারও খুব ভালো লাগে. But, as you said, budget-এরও তো ব্যাপার আছে. Anyway, তুই আগে garage-এ দেখিয়ে নে. Maybe its a simple fix. Hope so, ভাই."
+
+Kabir: "হ্যাঁ, সেই আশাতেই যাচ্ছি. ঠিক আছে, অর্জুন. পরে কথা হবে. Let me... let me go and see what the mechanic says."
+
+Arjun: "Okay, Kabir. Take care! And let me know কি হলো!"

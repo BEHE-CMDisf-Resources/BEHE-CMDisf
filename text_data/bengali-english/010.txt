@@ -1,0 +1,31 @@
+Arnav: তপন, তুই কি একটু free আছিস? আমার laptop-টা নিয়ে একটা… একটা massive সমস্যায় পড়েছি।
+Tapan: হ্যাঁ বল, free আছি। কী হয়েছে? Again virus?
+Arnav: আরে না, virus না। Actually… মানে, a-ami sure না। It’s running very… very slow. একটা folder খুলতে পাঁচ minute লাগছে।
+Tapan: পাঁচ minute! বলিস কী? তুই last time cuándo scan করেছিলিস?
+Arnav: এই তো… uhh, last week. Antivirus updated আছে। কিন্তু… কিন্তু সমস্যাটা কাল রাত থেকে হঠাৎ করে হচ্ছে।
+Tapan: Hmm, হঠাৎ করে হচ্ছে? তুই কি নতুন কোনো software install করেছিস? Or something you downloaded?
+Arnav: না তো। আমি তো… আমি তো শুধু browsing করছিলাম আর একটা movie দেখছিলাম। Wait… হ্যাঁ, একটা video editor download করেছিলাম। From a new website.
+Tapan: সর্বনাশ! That could be the problem. ওইসব website-এ… মানে, often malware থাকে। তুই এক্ষুনি ওটা uninstall কর।
+Arnav: Uninstall… uninstall তো করেছি। কিন্তু তাতেও… তাতেও কোনো লাভ হয়নি। Same slow.
+Tapan: আচ্ছা, তুই এক কাজ কর। Task Manager-টা খোল তো। Control-alt-delete.
+Arnav: দাঁড়া… খুলছি। হ্যাঁ, খুলেছি। কী দেখবো?
+Tapan: Processes tab-এ দ্যাখ। কোনো unknown process বা… বা খুব বেশি CPU usage দেখাচ্ছে কোনো application?
+Arnav: Umm… এখানে তো অনেকগুলো process চলছে। chrome.exe তো প্রায়… প্রায় ninety percent CPU নিচ্ছে। কিন্তু আমি তো Chrome-এ মাত্র দুটো tab খুলে রেখেছি।
+Tapan: Ninety percent! That’s the issue. তোর Chrome-এ… মানে, extension-গুলো একবার check কর। Maybe কোনো malicious extension install হয়ে গেছে।
+Arnav: Extension… দাঁড়া দেখছি। Settings-এ গিয়ে… right? হ্যাঁ, এখানে তো… ওহ God! এখানে তিন-চারটে extension দেখাচ্ছে যেগুলো আমি চিনিই না! 'Search Master', 'Ad Block Pro'… 이런 것들.
+Tapan: Exactly! ওইগুলোই আসল culprit. এক্ষুনি… এক্ষুনি ওগুলোকে remove কর।
+Arnav: করছি, করছি। Remove… Done. তিনটেই remove করে দিলাম। Now what? Restart করবো?
+Tapan: হ্যাঁ, একটা restart দে। আর restart করার পর… umm, একবার temporary files-গুলো clear করে নিস। Disk Cleanup চালিয়ে।
+Arnav: ঠিক আছে। দাঁড়া, আমি restart করে তোকে আবার ফোন করছি। Just… just hold on for five minutes.
+Tapan: Okay, no problem. আমি লাইনেই আছি। তুই… তুই আমাকে speaker-এ রাখ।
+Arnav: আচ্ছা। Restarting now… এটা… এটা তো restart হতেও normal-এর চেয়ে বেশি সময় নিচ্ছে।
+Tapan: That’s expected. ভেতরের malware-গুলো… you know, system-কে slow করে দিয়েছে। Let it take its time.
+Arnav: হ্যাঁ, on হচ্ছে… almost there. Okay, desktop এসে গেছে। Now… it feels a bit faster.
+Tapan: Good. এবার C drive-এর properties-এ গিয়ে Disk Cleanup-টা চালা।
+Arnav: চালাচ্ছি। হ্যাঁ… এতো… এতো temporary files! প্রায় five G B!
+Tapan: দেখলি? ওইগুলোই system-কে clog করে রেখেছিল। Clean it.
+Arnav: Done. Cleaned. এখন… এখন তো বেশ fast লাগছে। Wow! Tapan, you are a genius!
+Tapan: Haha, আরে না। This is a very common problem. এখন থেকে… মানে, unknown website থেকে কিছু download করার আগে দু'বার ভাববি।
+Arnav: আর করবো না। Thank you so much! তুই বাঁচালি আজকে।
+Tapan: No problem. চল, তাহলে রাখি এখন? কোনো সমস্যা হলে আবার ফোন করিস।
+Arnav: আচ্ছা, done. Bye!

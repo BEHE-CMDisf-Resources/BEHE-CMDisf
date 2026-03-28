@@ -1,0 +1,73 @@
+Professor: এই… তোরা সবাই quiet? Okay, আজ Newton’s Laws শুরু করব।
+
+Riya: Sir, Newton—মানে, ওই apple পড়ার গল্পটা?
+
+Professor: হাহা, হ্যাঁ… ওই story-টাই। কিন্তু আসলটা একটু different। Newton বলেছিল—“Every object continues in its state of rest or uniform motion… unless it is acted upon by some external force।”
+
+Arjun: Umm… sir, মানে first law-টা basically inertia?
+
+Professor: Exactly! Inertia—মানে জিনিসটা যেখানে আছে, সেখানে থাকতেই চাইবে। Example—তুই bus-এ দাঁড়িয়ে আছিস, হঠাৎ brake করলে তুই সামনে দিকে চলে যাবি।
+
+Rashmi: Wait wait… তাহলে আমি পড়ছিলাম… উহ্, যদি bus suddenly speed করে, আমরা পিছনে হেলি, right?
+
+Professor: Correct! That’s inertia of rest and inertia of motion, দুইটাই।
+
+Kabir: Sir, আমি একটু confused… মানে, force না থাকলে তো object চলতেই থাকবে?
+
+Professor: হ্যাঁ, সেটাই law বলে। Friction আর air resistance না থাকলে ball চলতেই থাকত।
+
+Riya: Ohhh… মানে cricket ball যদি ground-এ roll করে, friction না থাকলে সেটাও never stop হত?
+
+Professor: Precisely, good point।
+
+Arjun: Sir, second law-টা কী? আমি তো সবসময় first আর second গুলিয়ে ফেলি।
+
+Professor: উহ্, second law বলছে—force equals mass into acceleration। মানে F = m a।
+
+Rashmi: Hmm… Sir, suppose আমি বলি, যদি দুইটা object থাকে, একটা light, একটা heavy… same force দিলে outcome আলাদা হবে?
+
+Professor: Yes yes, একদম। Heavier object accelerate কম করবে, lighter object বেশি।
+
+Kabir: Ohh… তাই তো football kick করলে আর cricket ball kick করলে আলাদা feel হয়!
+
+Professor: Exactly! Nice observation।
+
+Riya: Umm… sir, third law-টা আমি সবসময় ভুলে যাই।
+
+Professor: Third law—every action has equal and opposite reaction।
+
+Arjun: Sir, উহ্—মানে, example?
+
+Professor: Simple… তুই wall push করলে, wall তোকে equal force-এ push back করে।
+
+Rashmi: হাহাহা, তাই তো wall ভাঙে না easily।
+
+Kabir: Arey sir, মানে jump করার সময় ground তোকে push করে তাই আমরা উপরে উঠি, right?
+
+Professor: Correct! That’s a very good example।
+
+Riya: Sir, আমি তো ভাবছিলাম—rocket launch-ও কি third law?
+
+Professor: হ্যাঁ, rocket gases backward eject করে, reaction-এ rocket upward যায়।
+
+Arjun: উফ, এখন clear লাগছে। মানে তিনটা law connect করলেই সব বোঝা যায়।
+
+Rashmi: Wait… একটা doubt। Sir, যদি friction না থাকে, তাহলে আমরা হাঁটতেই পারতাম না?
+
+Professor: হ্যাঁ, interesting question। Friction না থাকলে step নিলে ground push back করতে পারত না। তাই হাঁটা অসম্ভব হত।
+
+Kabir: Wah! মানে friction useless না, actually super important।
+
+Professor: Exactly, friction is a necessary evil।
+
+Riya: Sir, উহ্—মানে, এত সব শুনে একটা question আসছে মাথায়… কিন্তু… hmm, থাক, পরে জিজ্ঞেস করব।
+
+Professor: হাহা, ঠিক আছে। Next class-এ revise করে আসবি, তারপর জিজ্ঞেস করবি।
+
+Arjun: Okay sir, আজকে বেশ clear হল।
+
+Rashmi: হ্যাঁ, finally আমি first আর second আর গুলাচ্ছি না।
+
+Kabir: Same here! Thank you sir।
+
+Professor: Good. Class শেষ, see you next time।

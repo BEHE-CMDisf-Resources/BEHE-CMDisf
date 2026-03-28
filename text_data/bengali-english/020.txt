@@ -1,0 +1,67 @@
+Arjun: স্যার, আজকে কি topic হবে?
+Riya: হুম, teacher usually interesting examples দেন।
+Aditi: Wait wait, maybe physics related… আজকে cricket examples use করবেন?
+Tapan: আরে, স্যার তো বলেছিলেন last class-এ—gravitational force!
+Arjun: হুম, ঠিক আছে, let's see।
+
+Teacher: আরে, class, আজকে আমরা gravitational force নিয়ে আলোচনা করব, cricket examples use করে।
+Riya: Wow, sounds fun!
+Teacher: ধরো, তুমি ball throw করছো, vertical direction-এ। Ball-টা কেন নিচে আসে?
+Arjun: Gravity face করে, মানে, Earth pull করে।
+Aditi: স্যার, মানে, ball যত বড় force দিয়ে throw করি, তা gravity override করতে পারবে না?
+Teacher: Exactly, Aditi। Gravity always acts downward, irrespective of throw strength।
+Tapan: আরে, hmm, hmm… তাহলে bowler-র spin ball-কে direction change করতে পারে, কিন্তু gravity impact কমে না, right?
+Teacher: Correct, Tapan। Spin ball lateral motion দেয়, কিন্তু vertical pull—gravity আছে।
+Riya: So, ball flight distance depend করে throw strength plus gravitational pull—দুটোই।
+Teacher: হুম, hmm, যদি ball release height বেশি হয়, distance কিছুটা increase হবে।
+Arjun: Release height মানে, bowler delivery point higher?
+Teacher: Exactly, Arjun। Stump height এবং bowler arm-এ impact পড়ে।
+
+Aditi: স্যার, মানে, pitch-এ bounce predict করতে gravity consider করতে হয়?
+Teacher: Absolutely। Bounce height, time, spin সব physics calculation-এ gravity include।
+Tapan: আরে, hmm, hmm… flight time equals distance divided by speed minus gravity effect, right?
+Teacher: Close, Tapan। Actually, projectile motion equations apply করতে হবে: vertical motion s equals initial velocity multiplied by time plus half g multiplied by time squared।
+Riya: স্যার, g মানে acceleration due to gravity, nine point eight meter per second square।
+Teacher: হুম, correct। Ball mass এবং surface area ignore করলে simplified calculation হয়।
+
+Arjun: স্যার, যদি ball hit করা হয়, vertical height maximum কত হবে?
+Teacher: Depends on initial velocity plus angle। Cricket ball forty-five degree release angle usually maximum range দেয়।
+Aditi: Wait, মানে, angle-টা perfect হলে distance maximum হবে?
+Teacher: Exactly, Aditi। Horizontal range R equals initial velocity squared multiplied by sine two theta divided by g।
+Tapan: আরে, hmm, hmm… theta angle forty-five হলে sine two theta equals one, maximum range।
+
+Riya: স্যার, Yorker delivery-এ ball ground-এ পড়ে early, gravity dominant হয়?
+Teacher: হুম, Yorker low trajectory, distance কম, gravity effect more noticeable।
+Arjun: Ball bounce predict করতে, spin plus gravity combine করতে হয়?
+Teacher: Correct। Spin direction change করে, vertical pull gravity দেয়।
+
+Aditi: স্যার, boundary shots—ball full power hit করলে gravitational pull overcome হবে?
+Teacher: Haha, overcome না, but upward velocity high, time airborne বেশি। Gravity ball-কে eventually bring down করবে।
+Tapan: আরে, hmm, hmm, mean, ball in air time equals initial vertical velocity divided by g?
+Teacher: Close, Tapan। More accurately, time equals two multiplied by initial vertical velocity multiplied by sine theta divided by g।
+
+Riya: স্যার, fielder-রা catch করতে gravity consider করে trajectory predict করে?
+Teacher: হুম, exactly! Player brain approximate trajectory estimate করে—physics naturally।
+Arjun: S্যার, cricket practice-এ, ball height plus speed observe করে gravity feel হয়?
+Teacher: Correct। Real-life experience gravity concept reinforce করে।
+
+Aditi: স্যার, projectile motion formula-এ mass include হয় না, gravity same act করে?
+Teacher: হুম, Aditi। Mass cancel হয় free fall-এ, g constant।
+Tapan: আরে, hmm, hmm… cricket ball plus tennis ball, gravity effect same?
+Teacher: Yes, g same, air resistance different।
+
+Riya: স্যার, spin bowling plus gravitational pull mix করলে ball unpredictable হবে?
+Teacher: Exactly। Spin control lateral, gravity control vertical, combination challenging।
+
+Arjun: Wow, স্যার, physics plus cricket together অনেক fun।
+Aditi: হুম, projectile motion plus gravity cricket match-এ feel করা যায়।
+Tapan: আরে, hmm, hmm, আগের matches analyze করলে, ball trajectory predict করা easier।
+Teacher: Correct। Cricket physics understand করলে game appreciation increase হয়।
+
+Riya: স্যার, so conclusion—ball path predict করতে gravity plus initial velocity plus spin plus angle সব factor।
+Teacher: হুম, perfectly said! Gravitational force always acts, cricket rules follow naturally।
+Arjun: Haha, স্যার, next time boundary shot physics explain করবেন?
+Teacher: Haha, sure! Next class detailed analysis with real ball demo।
+Aditi: Sounds exciting!
+Tapan: Arre, let's practice applying equations on field!
+Riya: Perfect, class fun, physics plus cricket combined learning।
